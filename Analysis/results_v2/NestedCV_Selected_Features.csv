@@ -1,0 +1,6 @@
+Outer Fold,Features,N Features,DDM Features,Inner Balanced Accuracy,Inner ROC-AUC
+1,omission_rate + commission_rate + v_nogo + t0,4,2,0.7844594594594595,0.8027027027027027
+2,rt_mean + accuracy + commission_rate + v_go + v_nogo + t0,6,3,0.7824324324324324,0.7594594594594595
+3,rt_mean + rt_std + accuracy + omission_rate + v_go + v_nogo,6,2,0.7940789473684211,0.7723684210526317
+4,rt_mean + accuracy + v_nogo,3,1,0.7960526315789473,0.7907894736842106
+5,rt_std + accuracy + omission_rate + commission_rate + a + t0,6,2,0.8210526315789474,0.8118421052631578

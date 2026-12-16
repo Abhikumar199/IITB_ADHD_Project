@@ -1,0 +1,6 @@
+Outer Fold,Features,N Features,Inner Balanced Accuracy,Inner ROC-AUC
+1,accuracy,1,0.7237179487179488,0.7564102564102564
+2,rt_mean + accuracy + omission_rate + d_prime,4,0.7480769230769231,0.7628205128205129
+3,rt_mean + accuracy,2,0.7596153846153846,0.7474358974358974
+4,d_prime,1,0.7733974358974359,0.7586538461538462
+5,rt_std + commission_rate + d_prime,3,0.775,0.80875
